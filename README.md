@@ -2,11 +2,11 @@
 
 **AI & ML Engineering student | Python, Machine Learning and Generative AI**
 
-I'm a final-year student at Sir M Visvesvaraya Institute of Technology, Bengaluru (CGPA 9.43/10, graduating May 2027). I build and deploy ML and AI applications, and I'm **open to internships and entry-level roles** in AI/ML, data science and software development.
+I'm a final-year student at Sir M Visvesvaraya Institute of Technology, Bengaluru. I build and deploy ML and AI applications, and I'm **open to internships and entry-level roles** in AI/ML, data science and software development.
 
 ## 🛠️ Skills
 
-- **Languages:** Python, SQL, Java, C, C++, JavaScript
+- **Languages:** Python, SQL, Java, C , JavaScript
 - **ML and Deep Learning:** Scikit-learn, LightGBM, XGBoost, TensorFlow, PyTorch
 - **GenAI, NLP and Vision:** LLMs, Gemini API, Prompt Engineering, OpenCV
 - **Data:** Pandas, NumPy, Power BI, PostgreSQL, MongoDB
